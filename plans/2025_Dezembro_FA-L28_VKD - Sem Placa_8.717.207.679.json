@@ -1,0 +1,19 @@
+{
+    "month": "Dezembro",
+    "year": "2025",
+    "quantity": 144,
+    "family": "VKD - Sem Placa",
+    "line": "FA-L28",
+    "partnumber": "8.717.207.679",
+    "operators": 8,
+    "capacity": {
+        "1": 48,
+        "2": 96,
+        "3": 96,
+        "4": 96,
+        "5": 96,
+        "6": 96,
+        "7": 96,
+        "8": 96
+    }
+}

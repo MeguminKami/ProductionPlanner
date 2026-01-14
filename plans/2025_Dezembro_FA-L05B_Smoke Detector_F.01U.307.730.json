@@ -1,0 +1,20 @@
+{
+    "month": "Dezembro",
+    "year": "2025",
+    "quantity": 5280,
+    "family": "Smoke Detector",
+    "line": "FA-L05B",
+    "partnumber": "F.01U.307.730",
+    "operators": 9,
+    "capacity": {
+        "1": 26,
+        "2": 51,
+        "3": 77,
+        "4": 89,
+        "5": 89,
+        "6": 89,
+        "7": 89,
+        "8": 89,
+        "9": 73
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "month": "Dezembro",
+    "year": "2025",
+    "quantity": 512,
+    "family": "Compact 4.0",
+    "line": "FA-L31",
+    "partnumber": "8.738.742.320",
+    "operators": 8,
+    "capacity": {
+        "1": 43,
+        "2": 43,
+        "3": 43,
+        "4": 43,
+        "5": 43,
+        "6": 43,
+        "7": 43,
+        "8": 43
+    }
+}

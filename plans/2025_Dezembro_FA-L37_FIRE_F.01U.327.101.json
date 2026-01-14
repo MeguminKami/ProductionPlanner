@@ -1,0 +1,19 @@
+{
+    "month": "Dezembro",
+    "year": "2025",
+    "quantity": 6,
+    "family": "FIRE",
+    "line": "FA-L37",
+    "partnumber": "F.01U.327.101",
+    "operators": 8,
+    "capacity": {
+        "1": 4,
+        "2": 8,
+        "3": 8,
+        "4": 8,
+        "5": 8,
+        "6": 8,
+        "7": 8,
+        "8": 8
+    }
+}

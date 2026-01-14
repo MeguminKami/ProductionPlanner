@@ -1,0 +1,19 @@
+{
+    "month": "Dezembro",
+    "year": "2025",
+    "quantity": 500,
+    "family": "FIRE",
+    "line": "FA-L14",
+    "partnumber": "F.01U.289.120",
+    "operators": 8,
+    "capacity": {
+        "1": 68,
+        "2": 85,
+        "3": 112,
+        "4": 112,
+        "5": 112,
+        "6": 112,
+        "7": 112,
+        "8": 112
+    }
+}

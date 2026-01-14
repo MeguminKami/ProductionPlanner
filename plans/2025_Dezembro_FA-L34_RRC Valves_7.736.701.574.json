@@ -1,0 +1,19 @@
+{
+    "month": "Dezembro",
+    "year": "2025",
+    "quantity": 1600,
+    "family": "RRC Valves",
+    "line": "FA-L34",
+    "partnumber": "7.736.701.574",
+    "operators": 8,
+    "capacity": {
+        "1": 51,
+        "2": 51,
+        "3": 51,
+        "4": 51,
+        "5": 51,
+        "6": 51,
+        "7": 51,
+        "8": 51
+    }
+}

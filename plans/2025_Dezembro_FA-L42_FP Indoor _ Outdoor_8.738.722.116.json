@@ -1,0 +1,19 @@
+{
+    "month": "Dezembro",
+    "year": "2025",
+    "quantity": 80,
+    "family": "FP Indoor / Outdoor",
+    "line": "FA-L42",
+    "partnumber": "8.738.722.116",
+    "operators": 8,
+    "capacity": {
+        "1": 33,
+        "2": 33,
+        "3": 33,
+        "4": 33,
+        "5": 33,
+        "6": 33,
+        "7": 33,
+        "8": 33
+    }
+}

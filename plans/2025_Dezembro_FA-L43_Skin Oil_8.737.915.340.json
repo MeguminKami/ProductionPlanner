@@ -1,0 +1,19 @@
+{
+    "month": "Dezembro",
+    "year": "2025",
+    "quantity": 360,
+    "family": "Skin Oil",
+    "line": "FA-L43",
+    "partnumber": "8.737.915.340",
+    "operators": 8,
+    "capacity": {
+        "1": 13,
+        "2": 26,
+        "3": 36,
+        "4": 48,
+        "5": 48,
+        "6": 48,
+        "7": 48,
+        "8": 48
+    }
+}

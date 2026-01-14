@@ -1,0 +1,19 @@
+{
+    "month": "Dezembro",
+    "year": "2025",
+    "quantity": 213,
+    "family": "MAP",
+    "line": "FA-L25",
+    "partnumber": "F.01U.431.887",
+    "operators": 8,
+    "capacity": {
+        "1": 5,
+        "2": 5,
+        "3": 5,
+        "4": 5,
+        "5": 5,
+        "6": 5,
+        "7": 5,
+        "8": 5
+    }
+}

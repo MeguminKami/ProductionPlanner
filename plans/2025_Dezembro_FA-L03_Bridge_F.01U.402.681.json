@@ -1,0 +1,12 @@
+{
+    "month": "Dezembro",
+    "year": "2025",
+    "quantity": 520,
+    "family": "Bridge",
+    "line": "FA-L03",
+    "partnumber": "F.01U.402.681",
+    "operators": 1,
+    "capacity": {
+        "1": 10
+    }
+}

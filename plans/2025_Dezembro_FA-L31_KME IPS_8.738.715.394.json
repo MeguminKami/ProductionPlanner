@@ -1,0 +1,19 @@
+{
+    "month": "Dezembro",
+    "year": "2025",
+    "quantity": 384,
+    "family": "KME IPS",
+    "line": "FA-L31",
+    "partnumber": "8.738.715.394",
+    "operators": 8,
+    "capacity": {
+        "1": 27,
+        "2": 51,
+        "3": 51,
+        "4": 51,
+        "5": 51,
+        "6": 51,
+        "7": 51,
+        "8": 51
+    }
+}

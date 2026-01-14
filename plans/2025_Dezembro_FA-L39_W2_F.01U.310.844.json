@@ -1,0 +1,19 @@
+{
+    "month": "Dezembro",
+    "year": "2025",
+    "quantity": 5,
+    "family": "W2",
+    "line": "FA-L39",
+    "partnumber": "F.01U.310.844",
+    "operators": 8,
+    "capacity": {
+        "1": 13,
+        "2": 23,
+        "3": 23,
+        "4": 23,
+        "5": 23,
+        "6": 23,
+        "7": 23,
+        "8": 23
+    }
+}

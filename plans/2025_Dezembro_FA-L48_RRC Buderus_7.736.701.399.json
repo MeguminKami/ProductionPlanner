@@ -1,0 +1,19 @@
+{
+    "month": "Dezembro",
+    "year": "2025",
+    "quantity": 256,
+    "family": "RRC Buderus",
+    "line": "FA-L48",
+    "partnumber": "7.736.701.399",
+    "operators": 8,
+    "capacity": {
+        "1": 22,
+        "2": 30,
+        "3": 30,
+        "4": 30,
+        "5": 30,
+        "6": 30,
+        "7": 30,
+        "8": 30
+    }
+}

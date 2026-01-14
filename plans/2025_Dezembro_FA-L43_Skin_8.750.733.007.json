@@ -1,0 +1,19 @@
+{
+    "month": "Dezembro",
+    "year": "2025",
+    "quantity": 768,
+    "family": "Skin",
+    "line": "FA-L43",
+    "partnumber": "8.750.733.007",
+    "operators": 8,
+    "capacity": {
+        "1": 12,
+        "2": 24,
+        "3": 36,
+        "4": 47,
+        "5": 59,
+        "6": 59,
+        "7": 59,
+        "8": 59
+    }
+}

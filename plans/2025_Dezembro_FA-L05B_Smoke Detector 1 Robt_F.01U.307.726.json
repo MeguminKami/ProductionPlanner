@@ -1,0 +1,20 @@
+{
+    "month": "Dezembro",
+    "year": "2025",
+    "quantity": 16800,
+    "family": "Smoke Detector 1 Robt",
+    "line": "FA-L05B",
+    "partnumber": "F.01U.307.726",
+    "operators": 9,
+    "capacity": {
+        "1": 33,
+        "2": 65,
+        "3": 93,
+        "4": 99,
+        "5": 99,
+        "6": 99,
+        "7": 99,
+        "8": 99,
+        "9": 88
+    }
+}

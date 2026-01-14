@@ -1,0 +1,19 @@
+{
+    "month": "Dezembro",
+    "year": "2025",
+    "quantity": 512,
+    "family": "NC05 Racio",
+    "line": "FA-L35",
+    "partnumber": "8.737.713.435",
+    "operators": 8,
+    "capacity": {
+        "1": 19,
+        "2": 37,
+        "3": 53,
+        "4": 73,
+        "5": 79,
+        "6": 89,
+        "7": 89,
+        "8": 89
+    }
+}

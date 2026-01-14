@@ -1,0 +1,19 @@
+{
+    "month": "Dezembro",
+    "year": "2025",
+    "quantity": 20160,
+    "family": "EHS1+",
+    "line": "FA-L26",
+    "partnumber": "R.917.013.840",
+    "operators": 8,
+    "capacity": {
+        "1": 40,
+        "2": 80,
+        "3": 80,
+        "4": 80,
+        "5": 80,
+        "6": 80,
+        "7": 80,
+        "8": 80
+    }
+}

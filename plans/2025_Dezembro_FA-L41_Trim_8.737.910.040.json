@@ -1,0 +1,19 @@
+{
+    "month": "Dezembro",
+    "year": "2025",
+    "quantity": 1920,
+    "family": "Trim",
+    "line": "FA-L41",
+    "partnumber": "8.737.910.040",
+    "operators": 8,
+    "capacity": {
+        "1": 13,
+        "2": 26,
+        "3": 40,
+        "4": 41,
+        "5": 41,
+        "6": 41,
+        "7": 41,
+        "8": 41
+    }
+}

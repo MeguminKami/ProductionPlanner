@@ -1,0 +1,15 @@
+{
+    "month": "Dezembro",
+    "year": "2025",
+    "quantity": 1792,
+    "family": "PEN\u00b4s",
+    "line": "FA-L32A",
+    "partnumber": "8.737.910.277",
+    "operators": 8,
+    "capacity": {
+        "1": 100,
+        "2": 100,
+        "4": 280,
+        "8": 280
+    }
+}

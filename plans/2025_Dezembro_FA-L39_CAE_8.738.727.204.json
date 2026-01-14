@@ -1,0 +1,19 @@
+{
+    "month": "Dezembro",
+    "year": "2025",
+    "quantity": 32,
+    "family": "CAE",
+    "line": "FA-L39",
+    "partnumber": "8.738.727.204",
+    "operators": 8,
+    "capacity": {
+        "1": 22,
+        "2": 42,
+        "3": 42,
+        "4": 42,
+        "5": 42,
+        "6": 42,
+        "7": 42,
+        "8": 42
+    }
+}

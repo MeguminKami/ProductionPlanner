@@ -1,0 +1,19 @@
+{
+    "month": "Dezembro",
+    "year": "2025",
+    "quantity": 768,
+    "family": "Table Stand",
+    "line": "FA-L39",
+    "partnumber": "7.736.701.576",
+    "operators": 8,
+    "capacity": {
+        "1": 19,
+        "2": 27,
+        "3": 27,
+        "4": 27,
+        "5": 27,
+        "6": 27,
+        "7": 27,
+        "8": 27
+    }
+}

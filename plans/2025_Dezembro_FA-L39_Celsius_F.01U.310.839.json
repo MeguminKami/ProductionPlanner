@@ -1,0 +1,19 @@
+{
+    "month": "Dezembro",
+    "year": "2025",
+    "quantity": 12,
+    "family": "Celsius",
+    "line": "FA-L39",
+    "partnumber": "F.01U.310.839",
+    "operators": 8,
+    "capacity": {
+        "1": 9,
+        "2": 9,
+        "3": 9,
+        "4": 9,
+        "5": 9,
+        "6": 9,
+        "7": 9,
+        "8": 9
+    }
+}

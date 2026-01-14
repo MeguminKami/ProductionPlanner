@@ -1,0 +1,19 @@
+{
+    "month": "Dezembro",
+    "year": "2025",
+    "quantity": 384,
+    "family": "CU-DNA",
+    "line": "FA-L28",
+    "partnumber": "8.716.117.079",
+    "operators": 8,
+    "capacity": {
+        "1": 23,
+        "2": 40,
+        "3": 40,
+        "4": 40,
+        "5": 40,
+        "6": 40,
+        "7": 40,
+        "8": 40
+    }
+}

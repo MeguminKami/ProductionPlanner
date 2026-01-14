@@ -1,0 +1,19 @@
+{
+    "month": "Dezembro",
+    "year": "2025",
+    "quantity": 288,
+    "family": "VKD - Heatronic Racio",
+    "line": "FA-L35",
+    "partnumber": "8.748.300.956",
+    "operators": 8,
+    "capacity": {
+        "1": 16,
+        "2": 30,
+        "3": 53,
+        "4": 65,
+        "5": 80,
+        "6": 80,
+        "7": 80,
+        "8": 80
+    }
+}

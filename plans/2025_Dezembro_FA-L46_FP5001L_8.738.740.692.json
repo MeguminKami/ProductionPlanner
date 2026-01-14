@@ -1,0 +1,12 @@
+{
+    "month": "Dezembro",
+    "year": "2025",
+    "quantity": 160,
+    "family": "FP5001L",
+    "line": "FA-L46",
+    "partnumber": "8.738.740.692",
+    "operators": 1,
+    "capacity": {
+        "1": 18
+    }
+}

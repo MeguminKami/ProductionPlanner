@@ -1,0 +1,19 @@
+{
+    "month": "Dezembro",
+    "year": "2025",
+    "quantity": 1440,
+    "family": "EcoConfort",
+    "line": "FA-L34",
+    "partnumber": "8.738.713.064",
+    "operators": 8,
+    "capacity": {
+        "1": 55,
+        "2": 55,
+        "3": 55,
+        "4": 55,
+        "5": 55,
+        "6": 55,
+        "7": 55,
+        "8": 55
+    }
+}
